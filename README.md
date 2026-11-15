@@ -5,6 +5,20 @@
 
 ---
 
+## Key Findings & Deliverables
+
+### Summary of Diagnostic Findings
+* **Core-Periphery Polarization:** Across both Min-Max and Rank-based models, hyper-dense hubs in the National Capital Region (led by Manila and Makati) occupy the top tier of the Overall Index, while domains in BARMM and remote island provinces cluster in the bottom decile.
+* **Steep Economic & Infrastructure Concentration:** Commercial and physical infrastructure capacity exhibit the sharpest geographic concentration along major urban corridors, whereas lower-scoring peripheral domains face compounded proximity gaps.
+* **Broader Dispersion in Human Capital:** Unlike economic scale, Education and Healthcare scores show wider geographic spread—with smaller, non-metropolitan provinces (such as Batanes and Mountain Province) achieving strong relative standings independently of commercial density.
+* **Cautious Interpretation:** Index scores measure structural proximity and administrative density rather than direct causal determinants of local governance quality, and compact jurisdictions (such as Pateros) may appear elevated on density- or per-capita-normalized metrics without capturing cross-border service usage.
+
+### Project Artifacts
+* **Analytical Notebook:** [Provincial Opportunity Index — Full Spatial & Sectoral Diagnostic](notebooks/insights.ipynb) *(includes data ingestion, Min-Max vs. Rank comparisons, sector diagnostics, and cautious policy inferences)*
+* **Stakeholder Brief (Phase 5 — Path B):** [Executive Policy Brief (PDF)](output/Executive_Report_&_Spatial_Analysis.pdf) *(decision-oriented synthesis and regional typology summary for policy stakeholders)*
+
+---
+
 ## 1. Project Overview
 
 This project asks:
