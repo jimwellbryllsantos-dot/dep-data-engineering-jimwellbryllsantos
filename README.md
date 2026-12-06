@@ -14,8 +14,11 @@
 * **Cautious Interpretation:** Index scores measure structural proximity and administrative density rather than direct causal determinants of local governance quality, and compact jurisdictions (such as Pateros) may appear elevated on density- or per-capita-normalized metrics without capturing cross-border service usage.
 
 ### Project Artifacts
-* **Analytical Notebook:** [Provincial Opportunity Index — Full Spatial & Sectoral Diagnostic](notebooks/insights.ipynb) *(includes data ingestion, Min-Max vs. Rank comparisons, sector diagnostics, and cautious policy inferences)*
-* **Stakeholder Brief (Phase 5 — Path B):** [Executive Policy Brief (PDF)](output/Executive_Report_&_Spatial_Analysis.pdf) *(decision-oriented synthesis and regional typology summary for policy stakeholders)*
+* **Spatial & Sectoral Diagnostic Notebook:** [Provincial Opportunity Index — Full Spatial & Sectoral Diagnostic](notebooks/insights.ipynb) *(data ingestion, Min-Max vs. Rank comparisons, sector diagnostics, and baseline policy notes)*
+* **Segmentation Notebook (Week 17):** [Provincial Opportunity Index — Segmentation Analysis](notebooks/segmentation.ipynb) *(dual-scale tercile consensus segmentation across 119 domains, choropleth mapping, and saved outputs to `data/processed/final/seg_terciles.parquet` & `.csv`)*
+* **KPI & Metric Framework Notebook (Week 18):** [Provincial Opportunity Index — KPI Framework](notebooks/KPI.ipynb) *(loads `seg_terciles` to compute Composite Opportunity Standing, Cross-Sector Disparity, Human-Capital vs. Economic Gap, and Confirmed Archetype Share, plus cohort KPI visualizations)*
+* **Executive Stakeholder Brief (1-Page):** [Provincial Opportunity Index — Executive Brief (PDF)](output/Executive_Stakeholder_Brief.pdf) *(1-page decision-oriented baseline summary and KPI/archetype overview)*
+* **Technical & Spatial Report (6-Page):** [Provincial Opportunity Index — Technical Report (PDF)](output/Spatial_Analysis.pdf) *(full spatial and sector-level diagnostic across the 119 administrative domains)*
 
 ---
 
@@ -151,6 +154,14 @@ project-root/
 │       ├── staging/
 │       └── final/
 │
+├── notebooks/
+│   ├── insights.ipynb
+│   ├── segmentation.ipynb
+│   └── KPI.ipynb
+├── output/
+│   ├── Provincial_Opportunity_Index_Executive_Brief.pdf
+│   └── Provincial_Opportunity_Index_Technical_Report.pdf
+|
 ├── requirements.txt
 └── README.md
 ```
@@ -256,6 +267,12 @@ python scripts/06b_compute_index_rank-based_approach.py
 You can run **both 06a and 06b** because they write to different output files.
 
 ---
+
+### Post-Index Segmentation, KPIs & Reporting (Weeks 17–19)
+After generating `analytical_master_dataset_minmax.*` and `analytical_master_dataset_rank.*`:
+1. Run `notebooks/segmentation.ipynb` to compute dual-scale tercile consensus segments and save `data/processed/final/seg_terciles.parquet` and `data/processed/final/seg_terciles.csv`.
+2. Run `notebooks/KPI.ipynb` (in a clean kernel or after `segmentation.ipynb`) to load `seg_terciles` and generate the point-in-time baseline KPI summaries and cohort charts.
+3. Review the paired deliverables in `output/`: `Provincial_Opportunity_Index_Executive_Brief.pdf` (1-page brief) and `Provincial_Opportunity_Index_Technical_Report.pdf` (6-page spatial report).
 
 # 7. Run the Pipeline Flow-by-Flow
 
